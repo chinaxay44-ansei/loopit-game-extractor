@@ -1,0 +1,23 @@
+# Local app/device data. Do not publish these.
+loopit_appdata/
+loopit_appdata.tar
+loopit_extracted_game/
+loopit_fetched_game/
+loopit_games*/
+
+# APKs and screenshots captured during analysis.
+*.apk
+loopit_*.png
+window.xml
+
+# Python/runtime noise.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
